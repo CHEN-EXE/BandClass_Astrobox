@@ -41,46 +41,46 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "2.0.0",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.0.0.rpk",
-      "versionCode": 6,
+      "version": "2.2.2",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.2.2.rpk",
+      "versionCode": 20,
       "updatelogs": [
         {
-          "version": "2.0.0",
-          "content": "本次更新：\n修复了 10Pro，红米手表5/6 课程表存储问题\n解决了 同步器 导入限制\n新增 【考试模式】，可在设置页开启，进入模式后左滑返回。\n倒计时伪表盘支持点击任意处3次常亮\n支持在线表盘商城\n支持课程编辑页面添加【上课地点】\n优化全部页面结构\n首页多视图功能\n首页正在上课/即将上课置顶并支持折叠\n修复了 场景-X分钟候课 功能无效问题\n修复了 时间节点管理页面息屏会自动返回问题\n伪表盘支持更多主题切换\n伪表盘支持时间秒显示\n\n更多功能我不再写出，请自行探索！"
+          "version": "2.2.2",
+          "content": "时间来不及了，你们更新自己体验吧"
         }
       ]
     },
     "xmrw6": {
-      "version": "2.0.0",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.0.0.rpk",
-      "versionCode": 6,
+      "version": "2.2.2",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.2.2.rpk",
+      "versionCode": 20,
       "updatelogs": [
         {
-          "version": "2.0.0",
-          "content": "本次更新：\n修复了 10Pro，红米手表5/6 课程表存储问题\n解决了 同步器 导入限制\n新增 【考试模式】，可在设置页开启，进入模式后左滑返回。\n倒计时伪表盘支持点击任意处3次常亮\n支持在线表盘商城\n支持课程编辑页面添加【上课地点】\n优化全部页面结构\n首页多视图功能\n首页正在上课/即将上课置顶并支持折叠\n修复了 场景-X分钟候课 功能无效问题\n修复了 时间节点管理页面息屏会自动返回问题\n伪表盘支持更多主题切换\n伪表盘支持时间秒显示\n\n更多功能我不再写出，请自行探索！"
-        }
-      ]
-    },
-    "xmb9p": {
-      "version": "2.0.0",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.0.0.rpk",
-      "versionCode": 6,
-      "updatelogs": [
-        {
-          "version": "2.0.0",
-          "content": "本次更新：\n修复了 10Pro，红米手表5/6 课程表存储问题\n解决了 同步器 导入限制\n新增 【考试模式】，可在设置页开启，进入模式后左滑返回。\n倒计时伪表盘支持点击任意处3次常亮\n支持在线表盘商城\n支持课程编辑页面添加【上课地点】\n优化全部页面结构\n首页多视图功能\n首页正在上课/即将上课置顶并支持折叠\n修复了 场景-X分钟候课 功能无效问题\n修复了 时间节点管理页面息屏会自动返回问题\n伪表盘支持更多主题切换\n伪表盘支持时间秒显示\n\n更多功能我不再写出，请自行探索！"
+          "version": "2.2.2",
+          "content": "时间来不及了，你们更新自己体验吧"
         }
       ]
     },
     "xmb10p": {
-      "version": "2.0.0",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.0.0.rpk",
-      "versionCode": 6,
+      "version": "2.2.2",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.2.2.rpk",
+      "versionCode": 20,
       "updatelogs": [
         {
-          "version": "2.0.0",
-          "content": "本次更新：\n修复了 10Pro，红米手表5/6 课程表存储问题\n解决了 同步器 导入限制\n新增 【考试模式】，可在设置页开启，进入模式后左滑返回。\n倒计时伪表盘支持点击任意处3次常亮\n支持在线表盘商城\n支持课程编辑页面添加【上课地点】\n优化全部页面结构\n首页多视图功能\n首页正在上课/即将上课置顶并支持折叠\n修复了 场景-X分钟候课 功能无效问题\n修复了 时间节点管理页面息屏会自动返回问题\n伪表盘支持更多主题切换\n伪表盘支持时间秒显示\n\n更多功能我不再写出，请自行探索！"
+          "version": "2.2.2",
+          "content": "时间来不及了，你们更新自己体验吧"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "2.2.2",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.2.2.rpk",
+      "versionCode": 20,
+      "updatelogs": [
+        {
+          "version": "2.2.2",
+          "content": "时间来不及了，你们更新自己体验吧"
         }
       ]
     }
