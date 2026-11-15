@@ -3,7 +3,7 @@
     "id": "com.naoh.bandclass.classschedule",
     "restype": "quick_app",
     "name": "BandClass",
-    "description": "# BandClass\n## 课表、倒计时，\n一个快应用就够了\nBandClass V2\n支持多课表管理、考试模式和个性化表盘\n完全免费\n\n## 课程表编辑器\nhttps://bandclass.netlify.app/editor/\n\n\n\n已知适配设备\n小米手环9Pro,Redmi Watch 6,Readmi Watch5,小米手环10Pro\n其他小米手环穿戴产品可尝试在米坛社区（点击【官方网站】-【下载】）下载rpk安装运行，若手环死机请反复插拔充电器 10 次强制重启。\n\n功能介绍\n该课程表支持【课程倒计时】，【倒计时伪表盘】，【在线伪表盘商城】，【考试模式】，【多视图】，【课程表管理】，【课程管理】，【一键调课】，【自定义课程】。以及【场景】功能（适应学校规则或铃声规则），【计时器误差调整】，【X分钟等候上课】，另外提供更多个性化功能。\n\n该版本已支持同步器功能，可安装同步器进行配置\n\n\n\n更多穿戴设备持续兼容中。",
+    "description": "# BandClass\n## 课表、倒计时，\n一个快应用就够了\nBandClass V2\n支持多课表管理、考试模式和个性化表盘\n完全免费\n\n## 课程表编辑器\nhttps://bandclass.netlify.app/editor/\n\n\n\n已知适配设备\n小米手环9Pro,Redmi Watch 6,Readmi Watch5,小米手环10Pro\n其他小米手环穿戴产品可尝试在米坛社区（点击【官方网站】-【下载】）下载rpk安装运行，若手环死机请反复插拔充电器 10 次强制重启。\n\n功能介绍\n该课程表支持【课程倒计时】，【倒计时伪表盘】，【在线伪表盘商城】，【考试模式】，【多视图】，【课程表管理】，【课程管理】，【一键调课】，【自定义课程】。以及【场景】功能（适应学校规则或铃声规则），【计时器误差调整】，【X分钟等候上课】，另外提供更多个性化功能。在后面更新说了\n\n该版本已支持同步器功能，可安装同步器进行配置\n\n\n\n更多穿戴设备持续兼容中。\n\n=== V2.3.0 ===\n现在倒计时伪表盘商城，安装已开放。\n倒计时伪表盘已经不支持返回手势\n削弱了考试模式的复杂功能（要这么多复杂指令干嘛 又不是提供给上课玩/   考试作弊（绝对不行！！！）的 这个功能只是为了让大家在考试时去除其他功能，专心做题！）\n伪表盘主题可自定义 并支持输入rgb/十六进制\n支持一言功能（可自由开关且缓存）（10Pro仍旧网桥即可）\n支持快速清除手环 Files 存储的所有未能删除的卡片背景图\n\n还有一些新更新，来不及说了，开发者要去上课了。。。。。。\n<strong>但是还有一些BUG</strong>：关于页面图片严重错误，部分页面仍存在位置偏差，另外 同步器恢复功能有bug，别删掉重装，覆盖安装即可。。。\n<strong color=\"red\">绝对 绝对 不要删 Bandclass 旧版本！直接覆盖安装即可！！！！！<strong>\n没办法 时间不够。。。。。。。。。。尽可能修复\n（另外说一下 BC 的文件大小已经到了1MB左右（代码太多了 这也是没办法），安装后大概2MB-3MB左右，若配置的旧卡片背景图未能成功删除，占用可能会更多！（本开发者手环上BC占用4MB——）\n素材图来不及改了，看着用吧，跟实机上的区别不大。",
     "preview": [
       "media/容器 68.png",
       "media/容器 69.png",
@@ -37,53 +37,67 @@
       "title": "课程表编辑器",
       "url": "https://bandclass.netlify.app/editor",
       "icon": "book-open"
+    },
+    {
+      "title": "给点咖啡喝",
+      "url": "https://bandclass.netlify.app/money.html",
+      "icon": "money-wavy"
     }
   ],
   "downloads": {
     "xmrw5": {
-      "version": "2.2.2",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.2.2.rpk",
-      "versionCode": 20,
+      "version": "2.3.0",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.3.0.rpk",
+      "versionCode": 21,
       "updatelogs": [
         {
-          "version": "2.2.2",
-          "content": "时间来不及了，你们更新自己体验吧"
+          "version": "2.3.0",
+          "content": "=== V2.3.0 ===\n现在倒计时伪表盘商城，安装已开放。\n倒计时伪表盘已经不支持返回手势\n削弱了考试模式的复杂功能（要这么多复杂指令干嘛 又不是提供给上课玩/   考试作弊（绝对不行！！！）的 这个功能只是为了让大家在考试时去除其他功能，专心做题！）\n伪表盘主题可自定义 并支持输入rgb/十六进制\n支持一言功能（可自由开关且缓存）（10Pro仍旧网桥即可）\n支持快速清除手环 Files 存储的所有未能删除的卡片背景图\n\n还有一些新更新，来不及说了，开发者要去上课了。。。。。。\n<strong>但是还有一些BUG</strong>：关于页面图片严重错误，部分页面仍存在位置偏差，另外 同步器恢复功能有bug，别删掉重装，覆盖安装即可。。。\n<strong color=\"red\">绝对 绝对 不要删 Bandclass 旧版本！直接覆盖安装即可！！！！！<strong>\n没办法 时间不够。。。。。。。。。。尽可能修复\n（另外说一下 BC 的文件大小已经到了1MB左右（代码太多了 这也是没办法），安装后大概2MB-3MB左右，若配置的旧卡片背景图未能成功删除，占用可能会更多！（本开发者手环上BC占用4MB——）\n素材图来不及改了，看着用吧，跟实机上的区别不大。"
         }
       ]
     },
     "xmrw6": {
-      "version": "2.2.2",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.2.2.rpk",
-      "versionCode": 20,
+      "version": "2.3.0",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.3.0.rpk",
+      "versionCode": 21,
       "updatelogs": [
         {
-          "version": "2.2.2",
-          "content": "时间来不及了，你们更新自己体验吧"
+          "version": "2.3.0",
+          "content": "=== V2.3.0 ===\n现在倒计时伪表盘商城，安装已开放。\n倒计时伪表盘已经不支持返回手势\n削弱了考试模式的复杂功能（要这么多复杂指令干嘛 又不是提供给上课玩/   考试作弊（绝对不行！！！）的 这个功能只是为了让大家在考试时去除其他功能，专心做题！）\n伪表盘主题可自定义 并支持输入rgb/十六进制\n支持一言功能（可自由开关且缓存）（10Pro仍旧网桥即可）\n支持快速清除手环 Files 存储的所有未能删除的卡片背景图\n\n还有一些新更新，来不及说了，开发者要去上课了。。。。。。\n<strong>但是还有一些BUG</strong>：关于页面图片严重错误，部分页面仍存在位置偏差，另外 同步器恢复功能有bug，别删掉重装，覆盖安装即可。。。\n<strong color=\"red\">绝对 绝对 不要删 Bandclass 旧版本！直接覆盖安装即可！！！！！<strong>\n没办法 时间不够。。。。。。。。。。尽可能修复\n（另外说一下 BC 的文件大小已经到了1MB左右（代码太多了 这也是没办法），安装后大概2MB-3MB左右，若配置的旧卡片背景图未能成功删除，占用可能会更多！（本开发者手环上BC占用4MB——）\n素材图来不及改了，看着用吧，跟实机上的区别不大。"
         }
       ]
     },
     "xmb10p": {
-      "version": "2.2.2",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.2.2.rpk",
-      "versionCode": 20,
+      "version": "2.3.0",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.3.0.rpk",
+      "versionCode": 21,
       "updatelogs": [
         {
-          "version": "2.2.2",
-          "content": "时间来不及了，你们更新自己体验吧"
+          "version": "2.3.0",
+          "content": "=== V2.3.0 ===\n现在倒计时伪表盘商城，安装已开放。\n倒计时伪表盘已经不支持返回手势\n削弱了考试模式的复杂功能（要这么多复杂指令干嘛 又不是提供给上课玩/   考试作弊（绝对不行！！！）的 这个功能只是为了让大家在考试时去除其他功能，专心做题！）\n伪表盘主题可自定义 并支持输入rgb/十六进制\n支持一言功能（可自由开关且缓存）（10Pro仍旧网桥即可）\n支持快速清除手环 Files 存储的所有未能删除的卡片背景图\n\n还有一些新更新，来不及说了，开发者要去上课了。。。。。。\n<strong>但是还有一些BUG</strong>：关于页面图片严重错误，部分页面仍存在位置偏差，另外 同步器恢复功能有bug，别删掉重装，覆盖安装即可。。。\n<strong color=\"red\">绝对 绝对 不要删 Bandclass 旧版本！直接覆盖安装即可！！！！！<strong>\n没办法 时间不够。。。。。。。。。。尽可能修复\n（另外说一下 BC 的文件大小已经到了1MB左右（代码太多了 这也是没办法），安装后大概2MB-3MB左右，若配置的旧卡片背景图未能成功删除，占用可能会更多！（本开发者手环上BC占用4MB——）\n素材图来不及改了，看着用吧，跟实机上的区别不大。"
         }
       ]
     },
     "xmb9p": {
-      "version": "2.2.2",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.2.2.rpk",
-      "versionCode": 20,
+      "version": "2.3.0",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.2.3.0.rpk",
+      "versionCode": 21,
       "updatelogs": [
         {
-          "version": "2.2.2",
-          "content": "时间来不及了，你们更新自己体验吧"
+          "version": "2.3.0",
+          "content": "=== V2.3.0 ===\n现在倒计时伪表盘商城，安装已开放。\n倒计时伪表盘已经不支持返回手势\n削弱了考试模式的复杂功能（要这么多复杂指令干嘛 又不是提供给上课玩/   考试作弊（绝对不行！！！）的 这个功能只是为了让大家在考试时去除其他功能，专心做题！）\n伪表盘主题可自定义 并支持输入rgb/十六进制\n支持一言功能（可自由开关且缓存）（10Pro仍旧网桥即可）\n支持快速清除手环 Files 存储的所有未能删除的卡片背景图\n\n还有一些新更新，来不及说了，开发者要去上课了。。。。。。\n<strong>但是还有一些BUG</strong>：关于页面图片严重错误，部分页面仍存在位置偏差，另外 同步器恢复功能有bug，别删掉重装，覆盖安装即可。。。\n<strong color=\"red\">绝对 绝对 不要删 Bandclass 旧版本！直接覆盖安装即可！！！！！<strong>\n没办法 时间不够。。。。。。。。。。尽可能修复\n（另外说一下 BC 的文件大小已经到了1MB左右（代码太多了 这也是没办法），安装后大概2MB-3MB左右，若配置的旧卡片背景图未能成功删除，占用可能会更多！（本开发者手环上BC占用4MB——）\n素材图来不及改了，看着用吧，跟实机上的区别不大。"
         }
       ]
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "BandClass 同步器插件"
+        }
+      ]
+    }
+  }
 }
