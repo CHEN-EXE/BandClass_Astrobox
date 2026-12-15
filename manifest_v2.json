@@ -51,10 +51,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "3.1.0",
-      "file_name": "downloads/BandClass-3.1.0-release.rpk",
-      "versionCode": 39,
+      "version": "3.1.2",
+      "file_name": "downloads/BandClass-3.1.2-release.rpk",
+      "versionCode": 41,
       "updatelogs": [
+        {
+          "version": "3.1.2",
+          "content": "修复 10Pro独有问题：模块无法获取文件桥导致通知提醒失效"
+        },
         {
           "version": "3.1.0",
           "content": "修复了高级设置功能-模块同步 唤醒失败/延迟唤醒 的问题\n请与模块v1.2.1更新获得更棒体验"
@@ -62,10 +66,14 @@
       ]
     },
     "xmrw6": {
-      "version": "3.1.0",
-      "file_name": "downloads/BandClass-3.1.0-release.rpk",
-      "versionCode": 39,
+      "version": "3.1.2",
+      "file_name": "downloads/BandClass-3.1.2-release.rpk",
+      "versionCode": 41,
       "updatelogs": [
+        {
+          "version": "3.1.2",
+          "content": "修复 10Pro独有问题：模块无法获取文件桥导致通知提醒失效"
+        },
         {
           "version": "3.1.0",
           "content": "修复了高级设置功能-模块同步 唤醒失败/延迟唤醒 的问题\n请与模块v1.2.1更新获得更棒体验"
@@ -73,10 +81,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "3.1.0",
-      "file_name": "downloads/BandClass-3.1.0-release.rpk",
-      "versionCode": 39,
+      "version": "3.1.2",
+      "file_name": "downloads/BandClass-3.1.2-release.rpk",
+      "versionCode": 41,
       "updatelogs": [
+        {
+          "version": "3.1.2",
+          "content": "修复 10Pro独有问题：模块无法获取文件桥导致通知提醒失效"
+        },
         {
           "version": "3.1.0",
           "content": "修复了高级设置功能-模块同步 唤醒失败/延迟唤醒 的问题\n请与模块v1.2.1更新获得更棒体验"
@@ -84,10 +96,14 @@
       ]
     },
     "xmb10": {
-      "version": "3.1.0",
-      "file_name": "downloads/BandClass-3.1.0-release.rpk",
-      "versionCode": 39,
+      "version": "3.1.2",
+      "file_name": "downloads/BandClass-3.1.2-release.rpk",
+      "versionCode": 41,
       "updatelogs": [
+        {
+          "version": "3.1.2",
+          "content": "修复 10Pro独有问题：模块无法获取文件桥导致通知提醒失效"
+        },
         {
           "version": "3.1.0",
           "content": "修复了高级设置功能-模块同步 唤醒失败/延迟唤醒 的问题\n请与模块v1.2.1更新获得更棒体验"
@@ -95,10 +111,14 @@
       ]
     },
     "xmb10p": {
-      "version": "3.1.0",
-      "file_name": "downloads/BandClass-3.1.0-release.rpk",
-      "versionCode": 39,
+      "version": "3.1.2",
+      "file_name": "downloads/BandClass-3.1.2-release.rpk",
+      "versionCode": 41,
       "updatelogs": [
+        {
+          "version": "3.1.2",
+          "content": "修复 10Pro独有问题：模块无法获取文件桥导致通知提醒失效"
+        },
         {
           "version": "3.1.0",
           "content": "修复了高级设置功能-模块同步 唤醒失败/延迟唤醒 的问题\n请与模块v1.2.1更新获得更棒体验"
@@ -106,10 +126,14 @@
       ]
     },
     "xmb11": {
-      "version": "3.1.0",
-      "file_name": "downloads/BandClass-3.1.0-release.rpk",
-      "versionCode": 39,
+      "version": "3.1.2",
+      "file_name": "downloads/BandClass-3.1.2-release.rpk",
+      "versionCode": 41,
       "updatelogs": [
+        {
+          "version": "3.1.2",
+          "content": "修复 10Pro独有问题：模块无法获取文件桥导致通知提醒失效"
+        },
         {
           "version": "3.1.0",
           "content": "修复了高级设置功能-模块同步 唤醒失败/延迟唤醒 的问题\n请与模块v1.2.1更新获得更棒体验"
@@ -117,10 +141,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "3.1.0",
-      "file_name": "downloads/BandClass-3.1.0-release.rpk",
-      "versionCode": 39,
+      "version": "3.1.2",
+      "file_name": "downloads/BandClass-3.1.2-release.rpk",
+      "versionCode": 41,
       "updatelogs": [
+        {
+          "version": "3.1.2",
+          "content": "修复 10Pro独有问题：模块无法获取文件桥导致通知提醒失效"
+        },
         {
           "version": "3.1.0",
           "content": "修复了高级设置功能-模块同步 唤醒失败/延迟唤醒 的问题\n请与模块v1.2.1更新获得更棒体验"
@@ -128,10 +156,14 @@
       ]
     },
     "xmb9": {
-      "version": "3.1.0",
-      "file_name": "downloads/BandClass-3.1.0-release.rpk",
-      "versionCode": 39,
+      "version": "3.1.2",
+      "file_name": "downloads/BandClass-3.1.2-release.rpk",
+      "versionCode": 41,
       "updatelogs": [
+        {
+          "version": "3.1.2",
+          "content": "修复 10Pro独有问题：模块无法获取文件桥导致通知提醒失效"
+        },
         {
           "version": "3.1.0",
           "content": "修复了高级设置功能-模块同步 唤醒失败/延迟唤醒 的问题\n请与模块v1.2.1更新获得更棒体验"
@@ -139,10 +171,14 @@
       ]
     },
     "xmb9p": {
-      "version": "3.1.0",
-      "file_name": "downloads/BandClass-3.1.0-release.rpk",
-      "versionCode": 39,
+      "version": "3.1.2",
+      "file_name": "downloads/BandClass-3.1.2-release.rpk",
+      "versionCode": 41,
       "updatelogs": [
+        {
+          "version": "3.1.2",
+          "content": "修复 10Pro独有问题：模块无法获取文件桥导致通知提醒失效"
+        },
         {
           "version": "3.1.0",
           "content": "修复了高级设置功能-模块同步 唤醒失败/延迟唤醒 的问题\n请与模块v1.2.1更新获得更棒体验"
@@ -150,10 +186,14 @@
       ]
     },
     "xmws3": {
-      "version": "3.1.0",
-      "file_name": "downloads/BandClass-3.1.0-release.rpk",
-      "versionCode": 39,
+      "version": "3.1.2",
+      "file_name": "downloads/BandClass-3.1.2-release.rpk",
+      "versionCode": 41,
       "updatelogs": [
+        {
+          "version": "3.1.2",
+          "content": "修复 10Pro独有问题：模块无法获取文件桥导致通知提醒失效"
+        },
         {
           "version": "3.1.0",
           "content": "修复了高级设置功能-模块同步 唤醒失败/延迟唤醒 的问题\n请与模块v1.2.1更新获得更棒体验"
@@ -161,10 +201,14 @@
       ]
     },
     "xmws4": {
-      "version": "3.1.0",
-      "file_name": "downloads/BandClass-3.1.0-release.rpk",
-      "versionCode": 39,
+      "version": "3.1.2",
+      "file_name": "downloads/BandClass-3.1.2-release.rpk",
+      "versionCode": 41,
       "updatelogs": [
+        {
+          "version": "3.1.2",
+          "content": "修复 10Pro独有问题：模块无法获取文件桥导致通知提醒失效"
+        },
         {
           "version": "3.1.0",
           "content": "修复了高级设置功能-模块同步 唤醒失败/延迟唤醒 的问题\n请与模块v1.2.1更新获得更棒体验"
@@ -172,10 +216,14 @@
       ]
     },
     "xmws5": {
-      "version": "3.1.0",
-      "file_name": "downloads/BandClass-3.1.0-release.rpk",
-      "versionCode": 39,
+      "version": "3.1.2",
+      "file_name": "downloads/BandClass-3.1.2-release.rpk",
+      "versionCode": 41,
       "updatelogs": [
+        {
+          "version": "3.1.2",
+          "content": "修复 10Pro独有问题：模块无法获取文件桥导致通知提醒失效"
+        },
         {
           "version": "3.1.0",
           "content": "修复了高级设置功能-模块同步 唤醒失败/延迟唤醒 的问题\n请与模块v1.2.1更新获得更棒体验"
@@ -185,9 +233,9 @@
   },
   "ext": {
     "forceUpdate": {
-      "version": "3.1.0",
+      "version": "3.1.2",
       "strategy": "prompt",
-      "reason": "建议更新：修复了模块 唤醒失败/延迟唤醒 的问题"
+      "reason": "修复10Pro独有的模块通信失效问题，强烈建议更新"
     },
     "bundledResources": {
       "required": [
