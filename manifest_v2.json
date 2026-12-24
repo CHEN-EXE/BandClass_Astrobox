@@ -280,11 +280,6 @@
     }
   },
   "ext": {
-    "forceUpdate": {
-      "version": "3.3.13",
-      "strategy": "prompt",
-      "reason": "针对胶囊屏圆形屏幕重新适配并新增更多有趣的功能建议更新"
-    },
     "bundledResources": {
       "required": [
         {
