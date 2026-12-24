@@ -39,7 +39,7 @@
       "icon": "book-open"
     },
     {
-      "title": "给点咖啡喝吧",
+      "title": "给点咖啡喝",
       "url": "https://bandclass.netlify.app/money.html",
       "icon": "money-wavy"
     },
@@ -51,10 +51,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "3.3.13",
-      "file_name": "downloads/BandClass-3.3.13-release.rpk",
-      "versionCode": 59,
+      "version": "3.3.15",
+      "file_name": "downloads/BandClass-3.3.15-release.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "3.3.15",
+          "content": "支持上课地点选择预置或管理预置数据\n修复关于页面无法滑动的问题"
+        },
         {
           "version": "3.3.13",
           "content": "全新适配方案：对胶囊屏，圆屏幕，RW系列进行重新适配，按照三种不同header布局，已在模拟器测试。\n插件支持CSES,XLS课程表导入。稍后会更新到插件源。\n点击底部一言可以查看详细内容。\n倒计时页面针对四种模式进行重构\n高级设置页面强制要求用户在开启Canopus模块文件桥服务后开启Lua同步开关，确保数据同步准确。\n优化性能，若仍遇重启问题，如果不频繁，为正常现象Vela的事情不关我的事，如果频繁，你的设备若不支持我的模块，你可以去高级设置把同步开关关掉，确保快应用不频繁读写数据。\n若仍有问题 欢迎Q 群讨论或者评论区告诉我！"
@@ -70,10 +74,14 @@
       ]
     },
     "xmrw6": {
-      "version": "3.3.13",
-      "file_name": "downloads/BandClass-3.3.13-release.rpk",
-      "versionCode": 59,
+      "version": "3.3.15",
+      "file_name": "downloads/BandClass-3.3.15-release.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "3.3.15",
+          "content": "支持上课地点选择预置或管理预置数据\n修复关于页面无法滑动的问题"
+        },
         {
           "version": "3.3.13",
           "content": "全新适配方案：对胶囊屏，圆屏幕，RW系列进行重新适配，按照三种不同header布局，已在模拟器测试。\n插件支持CSES,XLS课程表导入。稍后会更新到插件源。\n点击底部一言可以查看详细内容。\n倒计时页面针对四种模式进行重构\n高级设置页面强制要求用户在开启Canopus模块文件桥服务后开启Lua同步开关，确保数据同步准确。\n优化性能，若仍遇重启问题，如果不频繁，为正常现象Vela的事情不关我的事，如果频繁，你的设备若不支持我的模块，你可以去高级设置把同步开关关掉，确保快应用不频繁读写数据。\n若仍有问题 欢迎Q 群讨论或者评论区告诉我！"
@@ -89,10 +97,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "3.3.13",
-      "file_name": "downloads/BandClass-3.3.13-release.rpk",
-      "versionCode": 59,
+      "version": "3.3.15",
+      "file_name": "downloads/BandClass-3.3.15-release.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "3.3.15",
+          "content": "支持上课地点选择预置或管理预置数据\n修复关于页面无法滑动的问题"
+        },
         {
           "version": "3.3.13",
           "content": "全新适配方案：对胶囊屏，圆屏幕，RW系列进行重新适配，按照三种不同header布局，已在模拟器测试。\n插件支持CSES,XLS课程表导入。稍后会更新到插件源。\n点击底部一言可以查看详细内容。\n倒计时页面针对四种模式进行重构\n高级设置页面强制要求用户在开启Canopus模块文件桥服务后开启Lua同步开关，确保数据同步准确。\n优化性能，若仍遇重启问题，如果不频繁，为正常现象Vela的事情不关我的事，如果频繁，你的设备若不支持我的模块，你可以去高级设置把同步开关关掉，确保快应用不频繁读写数据。\n若仍有问题 欢迎Q 群讨论或者评论区告诉我！"
@@ -108,10 +120,14 @@
       ]
     },
     "xmb10": {
-      "version": "3.3.13",
-      "file_name": "downloads/BandClass-3.3.13-release.rpk",
-      "versionCode": 59,
+      "version": "3.3.15",
+      "file_name": "downloads/BandClass-3.3.15-release.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "3.3.15",
+          "content": "支持上课地点选择预置或管理预置数据\n修复关于页面无法滑动的问题"
+        },
         {
           "version": "3.3.13",
           "content": "全新适配方案：对胶囊屏，圆屏幕，RW系列进行重新适配，按照三种不同header布局，已在模拟器测试。\n插件支持CSES,XLS课程表导入。稍后会更新到插件源。\n点击底部一言可以查看详细内容。\n倒计时页面针对四种模式进行重构\n高级设置页面强制要求用户在开启Canopus模块文件桥服务后开启Lua同步开关，确保数据同步准确。\n优化性能，若仍遇重启问题，如果不频繁，为正常现象Vela的事情不关我的事，如果频繁，你的设备若不支持我的模块，你可以去高级设置把同步开关关掉，确保快应用不频繁读写数据。\n若仍有问题 欢迎Q 群讨论或者评论区告诉我！"
@@ -127,10 +143,14 @@
       ]
     },
     "xmb10p": {
-      "version": "3.3.13",
-      "file_name": "downloads/BandClass-3.3.13-release.rpk",
-      "versionCode": 59,
+      "version": "3.3.15",
+      "file_name": "downloads/BandClass-3.3.15-release.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "3.3.15",
+          "content": "支持上课地点选择预置或管理预置数据\n修复关于页面无法滑动的问题"
+        },
         {
           "version": "3.3.13",
           "content": "全新适配方案：对胶囊屏，圆屏幕，RW系列进行重新适配，按照三种不同header布局，已在模拟器测试。\n插件支持CSES,XLS课程表导入。稍后会更新到插件源。\n点击底部一言可以查看详细内容。\n倒计时页面针对四种模式进行重构\n高级设置页面强制要求用户在开启Canopus模块文件桥服务后开启Lua同步开关，确保数据同步准确。\n优化性能，若仍遇重启问题，如果不频繁，为正常现象Vela的事情不关我的事，如果频繁，你的设备若不支持我的模块，你可以去高级设置把同步开关关掉，确保快应用不频繁读写数据。\n若仍有问题 欢迎Q 群讨论或者评论区告诉我！"
@@ -146,10 +166,14 @@
       ]
     },
     "xmb11": {
-      "version": "3.3.13",
-      "file_name": "downloads/BandClass-3.3.13-release.rpk",
-      "versionCode": 59,
+      "version": "3.3.15",
+      "file_name": "downloads/BandClass-3.3.15-release.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "3.3.15",
+          "content": "支持上课地点选择预置或管理预置数据\n修复关于页面无法滑动的问题"
+        },
         {
           "version": "3.3.13",
           "content": "全新适配方案：对胶囊屏，圆屏幕，RW系列进行重新适配，按照三种不同header布局，已在模拟器测试。\n插件支持CSES,XLS课程表导入。稍后会更新到插件源。\n点击底部一言可以查看详细内容。\n倒计时页面针对四种模式进行重构\n高级设置页面强制要求用户在开启Canopus模块文件桥服务后开启Lua同步开关，确保数据同步准确。\n优化性能，若仍遇重启问题，如果不频繁，为正常现象Vela的事情不关我的事，如果频繁，你的设备若不支持我的模块，你可以去高级设置把同步开关关掉，确保快应用不频繁读写数据。\n若仍有问题 欢迎Q 群讨论或者评论区告诉我！"
@@ -165,10 +189,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "3.3.13",
-      "file_name": "downloads/BandClass-3.3.13-release.rpk",
-      "versionCode": 59,
+      "version": "3.3.15",
+      "file_name": "downloads/BandClass-3.3.15-release.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "3.3.15",
+          "content": "支持上课地点选择预置或管理预置数据\n修复关于页面无法滑动的问题"
+        },
         {
           "version": "3.3.13",
           "content": "全新适配方案：对胶囊屏，圆屏幕，RW系列进行重新适配，按照三种不同header布局，已在模拟器测试。\n插件支持CSES,XLS课程表导入。稍后会更新到插件源。\n点击底部一言可以查看详细内容。\n倒计时页面针对四种模式进行重构\n高级设置页面强制要求用户在开启Canopus模块文件桥服务后开启Lua同步开关，确保数据同步准确。\n优化性能，若仍遇重启问题，如果不频繁，为正常现象Vela的事情不关我的事，如果频繁，你的设备若不支持我的模块，你可以去高级设置把同步开关关掉，确保快应用不频繁读写数据。\n若仍有问题 欢迎Q 群讨论或者评论区告诉我！"
@@ -184,10 +212,14 @@
       ]
     },
     "xmb9": {
-      "version": "3.3.13",
-      "file_name": "downloads/BandClass-3.3.13-release.rpk",
-      "versionCode": 59,
+      "version": "3.3.15",
+      "file_name": "downloads/BandClass-3.3.15-release.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "3.3.15",
+          "content": "支持上课地点选择预置或管理预置数据\n修复关于页面无法滑动的问题"
+        },
         {
           "version": "3.3.13",
           "content": "全新适配方案：对胶囊屏，圆屏幕，RW系列进行重新适配，按照三种不同header布局，已在模拟器测试。\n插件支持CSES,XLS课程表导入。稍后会更新到插件源。\n点击底部一言可以查看详细内容。\n倒计时页面针对四种模式进行重构\n高级设置页面强制要求用户在开启Canopus模块文件桥服务后开启Lua同步开关，确保数据同步准确。\n优化性能，若仍遇重启问题，如果不频繁，为正常现象Vela的事情不关我的事，如果频繁，你的设备若不支持我的模块，你可以去高级设置把同步开关关掉，确保快应用不频繁读写数据。\n若仍有问题 欢迎Q 群讨论或者评论区告诉我！"
@@ -203,10 +235,14 @@
       ]
     },
     "xmb9p": {
-      "version": "3.3.13",
-      "file_name": "downloads/BandClass-3.3.13-release.rpk",
-      "versionCode": 59,
+      "version": "3.3.15",
+      "file_name": "downloads/BandClass-3.3.15-release.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "3.3.15",
+          "content": "支持上课地点选择预置或管理预置数据\n修复关于页面无法滑动的问题"
+        },
         {
           "version": "3.3.13",
           "content": "全新适配方案：对胶囊屏，圆屏幕，RW系列进行重新适配，按照三种不同header布局，已在模拟器测试。\n插件支持CSES,XLS课程表导入。稍后会更新到插件源。\n点击底部一言可以查看详细内容。\n倒计时页面针对四种模式进行重构\n高级设置页面强制要求用户在开启Canopus模块文件桥服务后开启Lua同步开关，确保数据同步准确。\n优化性能，若仍遇重启问题，如果不频繁，为正常现象Vela的事情不关我的事，如果频繁，你的设备若不支持我的模块，你可以去高级设置把同步开关关掉，确保快应用不频繁读写数据。\n若仍有问题 欢迎Q 群讨论或者评论区告诉我！"
@@ -222,10 +258,14 @@
       ]
     },
     "xmws3": {
-      "version": "3.3.13",
-      "file_name": "downloads/BandClass-3.3.13-release.rpk",
-      "versionCode": 59,
+      "version": "3.3.15",
+      "file_name": "downloads/BandClass-3.3.15-release.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "3.3.15",
+          "content": "支持上课地点选择预置或管理预置数据\n修复关于页面无法滑动的问题"
+        },
         {
           "version": "3.3.13",
           "content": "全新适配方案：对胶囊屏，圆屏幕，RW系列进行重新适配，按照三种不同header布局，已在模拟器测试。\n插件支持CSES,XLS课程表导入。稍后会更新到插件源。\n点击底部一言可以查看详细内容。\n倒计时页面针对四种模式进行重构\n高级设置页面强制要求用户在开启Canopus模块文件桥服务后开启Lua同步开关，确保数据同步准确。\n优化性能，若仍遇重启问题，如果不频繁，为正常现象Vela的事情不关我的事，如果频繁，你的设备若不支持我的模块，你可以去高级设置把同步开关关掉，确保快应用不频繁读写数据。\n若仍有问题 欢迎Q 群讨论或者评论区告诉我！"
@@ -241,10 +281,14 @@
       ]
     },
     "xmws4": {
-      "version": "3.3.13",
-      "file_name": "downloads/BandClass-3.3.13-release.rpk",
-      "versionCode": 59,
+      "version": "3.3.15",
+      "file_name": "downloads/BandClass-3.3.15-release.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "3.3.15",
+          "content": "支持上课地点选择预置或管理预置数据\n修复关于页面无法滑动的问题"
+        },
         {
           "version": "3.3.13",
           "content": "全新适配方案：对胶囊屏，圆屏幕，RW系列进行重新适配，按照三种不同header布局，已在模拟器测试。\n插件支持CSES,XLS课程表导入。稍后会更新到插件源。\n点击底部一言可以查看详细内容。\n倒计时页面针对四种模式进行重构\n高级设置页面强制要求用户在开启Canopus模块文件桥服务后开启Lua同步开关，确保数据同步准确。\n优化性能，若仍遇重启问题，如果不频繁，为正常现象Vela的事情不关我的事，如果频繁，你的设备若不支持我的模块，你可以去高级设置把同步开关关掉，确保快应用不频繁读写数据。\n若仍有问题 欢迎Q 群讨论或者评论区告诉我！"
@@ -260,10 +304,14 @@
       ]
     },
     "xmws5": {
-      "version": "3.3.13",
-      "file_name": "downloads/BandClass-3.3.13-release.rpk",
-      "versionCode": 59,
+      "version": "3.3.15",
+      "file_name": "downloads/BandClass-3.3.15-release.rpk",
+      "versionCode": 61,
       "updatelogs": [
+        {
+          "version": "3.3.15",
+          "content": "支持上课地点选择预置或管理预置数据\n修复关于页面无法滑动的问题"
+        },
         {
           "version": "3.3.13",
           "content": "全新适配方案：对胶囊屏，圆屏幕，RW系列进行重新适配，按照三种不同header布局，已在模拟器测试。\n插件支持CSES,XLS课程表导入。稍后会更新到插件源。\n点击底部一言可以查看详细内容。\n倒计时页面针对四种模式进行重构\n高级设置页面强制要求用户在开启Canopus模块文件桥服务后开启Lua同步开关，确保数据同步准确。\n优化性能，若仍遇重启问题，如果不频繁，为正常现象Vela的事情不关我的事，如果频繁，你的设备若不支持我的模块，你可以去高级设置把同步开关关掉，确保快应用不频繁读写数据。\n若仍有问题 欢迎Q 群讨论或者评论区告诉我！"
