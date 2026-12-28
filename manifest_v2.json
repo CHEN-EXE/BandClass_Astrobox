@@ -51,10 +51,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "3.3.17",
-      "file_name": "downloads/BandClass-3.3.17-release.rpk",
-      "versionCode": 63,
+      "version": "3.3.18",
+      "file_name": "downloads/BandClass-3.3.18-release.rpk",
+      "versionCode": 64,
       "updatelogs": [
+        {
+          "version": "3.3.18",
+          "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
+        },
         {
           "version": "3.3.17",
           "content": "久等了！\n这一次我为场景功能增加了两个功能：多周轮换，周五自定义时段（记得给插件更新到最新版本）\n另外模块有了更新的功能：自定义提醒内容，和定时开关提醒以及手动开关提醒。\n记得模块要更新到v1.3.2"
@@ -78,10 +82,14 @@
       ]
     },
     "xmrw6": {
-      "version": "3.3.17",
-      "file_name": "downloads/BandClass-3.3.17-release.rpk",
-      "versionCode": 63,
+      "version": "3.3.18",
+      "file_name": "downloads/BandClass-3.3.18-release.rpk",
+      "versionCode": 64,
       "updatelogs": [
+        {
+          "version": "3.3.18",
+          "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
+        },
         {
           "version": "3.3.17",
           "content": "久等了！\n这一次我为场景功能增加了两个功能：多周轮换，周五自定义时段（记得给插件更新到最新版本）\n另外模块有了更新的功能：自定义提醒内容，和定时开关提醒以及手动开关提醒。\n记得模块要更新到v1.3.2"
@@ -105,10 +113,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "3.3.17",
-      "file_name": "downloads/BandClass-3.3.17-release.rpk",
-      "versionCode": 63,
+      "version": "3.3.18",
+      "file_name": "downloads/BandClass-3.3.18-release.rpk",
+      "versionCode": 64,
       "updatelogs": [
+        {
+          "version": "3.3.18",
+          "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
+        },
         {
           "version": "3.3.17",
           "content": "久等了！\n这一次我为场景功能增加了两个功能：多周轮换，周五自定义时段（记得给插件更新到最新版本）\n另外模块有了更新的功能：自定义提醒内容，和定时开关提醒以及手动开关提醒。\n记得模块要更新到v1.3.2"
@@ -132,10 +144,14 @@
       ]
     },
     "xmb10": {
-      "version": "3.3.17",
-      "file_name": "downloads/BandClass-3.3.17-release.rpk",
-      "versionCode": 63,
+      "version": "3.3.18",
+      "file_name": "downloads/BandClass-3.3.18-release.rpk",
+      "versionCode": 64,
       "updatelogs": [
+        {
+          "version": "3.3.18",
+          "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
+        },
         {
           "version": "3.3.17",
           "content": "久等了！\n这一次我为场景功能增加了两个功能：多周轮换，周五自定义时段（记得给插件更新到最新版本）\n另外模块有了更新的功能：自定义提醒内容，和定时开关提醒以及手动开关提醒。\n记得模块要更新到v1.3.2"
@@ -159,10 +175,14 @@
       ]
     },
     "xmb10p": {
-      "version": "3.3.17",
-      "file_name": "downloads/BandClass-3.3.17-release.rpk",
-      "versionCode": 63,
+      "version": "3.3.18",
+      "file_name": "downloads/BandClass-3.3.18-release.rpk",
+      "versionCode": 64,
       "updatelogs": [
+        {
+          "version": "3.3.18",
+          "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
+        },
         {
           "version": "3.3.17",
           "content": "久等了！\n这一次我为场景功能增加了两个功能：多周轮换，周五自定义时段（记得给插件更新到最新版本）\n另外模块有了更新的功能：自定义提醒内容，和定时开关提醒以及手动开关提醒。\n记得模块要更新到v1.3.2"
@@ -186,10 +206,14 @@
       ]
     },
     "xmb11": {
-      "version": "3.3.17",
-      "file_name": "downloads/BandClass-3.3.17-release.rpk",
-      "versionCode": 63,
+      "version": "3.3.18",
+      "file_name": "downloads/BandClass-3.3.18-release.rpk",
+      "versionCode": 64,
       "updatelogs": [
+        {
+          "version": "3.3.18",
+          "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
+        },
         {
           "version": "3.3.17",
           "content": "久等了！\n这一次我为场景功能增加了两个功能：多周轮换，周五自定义时段（记得给插件更新到最新版本）\n另外模块有了更新的功能：自定义提醒内容，和定时开关提醒以及手动开关提醒。\n记得模块要更新到v1.3.2"
@@ -213,10 +237,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "3.3.17",
-      "file_name": "downloads/BandClass-3.3.17-release.rpk",
-      "versionCode": 63,
+      "version": "3.3.18",
+      "file_name": "downloads/BandClass-3.3.18-release.rpk",
+      "versionCode": 64,
       "updatelogs": [
+        {
+          "version": "3.3.18",
+          "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
+        },
         {
           "version": "3.3.17",
           "content": "久等了！\n这一次我为场景功能增加了两个功能：多周轮换，周五自定义时段（记得给插件更新到最新版本）\n另外模块有了更新的功能：自定义提醒内容，和定时开关提醒以及手动开关提醒。\n记得模块要更新到v1.3.2"
@@ -240,10 +268,14 @@
       ]
     },
     "xmb9": {
-      "version": "3.3.17",
-      "file_name": "downloads/BandClass-3.3.17-release.rpk",
-      "versionCode": 63,
+      "version": "3.3.18",
+      "file_name": "downloads/BandClass-3.3.18-release.rpk",
+      "versionCode": 64,
       "updatelogs": [
+        {
+          "version": "3.3.18",
+          "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
+        },
         {
           "version": "3.3.17",
           "content": "久等了！\n这一次我为场景功能增加了两个功能：多周轮换，周五自定义时段（记得给插件更新到最新版本）\n另外模块有了更新的功能：自定义提醒内容，和定时开关提醒以及手动开关提醒。\n记得模块要更新到v1.3.2"
@@ -267,10 +299,14 @@
       ]
     },
     "xmb9p": {
-      "version": "3.3.17",
-      "file_name": "downloads/BandClass-3.3.17-release.rpk",
-      "versionCode": 63,
+      "version": "3.3.18",
+      "file_name": "downloads/BandClass-3.3.18-release.rpk",
+      "versionCode": 64,
       "updatelogs": [
+        {
+          "version": "3.3.18",
+          "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
+        },
         {
           "version": "3.3.17",
           "content": "久等了！\n这一次我为场景功能增加了两个功能：多周轮换，周五自定义时段（记得给插件更新到最新版本）\n另外模块有了更新的功能：自定义提醒内容，和定时开关提醒以及手动开关提醒。\n记得模块要更新到v1.3.2"
@@ -294,10 +330,14 @@
       ]
     },
     "xmws3": {
-      "version": "3.3.17",
-      "file_name": "downloads/BandClass-3.3.17-release.rpk",
-      "versionCode": 63,
+      "version": "3.3.18",
+      "file_name": "downloads/BandClass-3.3.18-release.rpk",
+      "versionCode": 64,
       "updatelogs": [
+        {
+          "version": "3.3.18",
+          "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
+        },
         {
           "version": "3.3.17",
           "content": "久等了！\n这一次我为场景功能增加了两个功能：多周轮换，周五自定义时段（记得给插件更新到最新版本）\n另外模块有了更新的功能：自定义提醒内容，和定时开关提醒以及手动开关提醒。\n记得模块要更新到v1.3.2"
@@ -321,10 +361,14 @@
       ]
     },
     "xmws4": {
-      "version": "3.3.17",
-      "file_name": "downloads/BandClass-3.3.17-release.rpk",
-      "versionCode": 63,
+      "version": "3.3.18",
+      "file_name": "downloads/BandClass-3.3.18-release.rpk",
+      "versionCode": 64,
       "updatelogs": [
+        {
+          "version": "3.3.18",
+          "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
+        },
         {
           "version": "3.3.17",
           "content": "久等了！\n这一次我为场景功能增加了两个功能：多周轮换，周五自定义时段（记得给插件更新到最新版本）\n另外模块有了更新的功能：自定义提醒内容，和定时开关提醒以及手动开关提醒。\n记得模块要更新到v1.3.2"
@@ -348,10 +392,14 @@
       ]
     },
     "xmws5": {
-      "version": "3.3.17",
-      "file_name": "downloads/BandClass-3.3.17-release.rpk",
-      "versionCode": 63,
+      "version": "3.3.18",
+      "file_name": "downloads/BandClass-3.3.18-release.rpk",
+      "versionCode": 64,
       "updatelogs": [
+        {
+          "version": "3.3.18",
+          "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
+        },
         {
           "version": "3.3.17",
           "content": "久等了！\n这一次我为场景功能增加了两个功能：多周轮换，周五自定义时段（记得给插件更新到最新版本）\n另外模块有了更新的功能：自定义提醒内容，和定时开关提醒以及手动开关提醒。\n记得模块要更新到v1.3.2"
