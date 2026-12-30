@@ -51,10 +51,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "3.3.21",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.21.rpk",
-      "versionCode": 67,
+      "version": "3.3.23",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.23.rpk",
+      "versionCode": 69,
       "updatelogs": [
+        {
+          "version": "3.3.23",
+          "content": "优化界面显示内容，使其变得更简化，一眼就能看懂。\n优化快应用与模块数据同步模式"
+        },
         {
           "version": "3.3.18",
           "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
@@ -82,10 +86,14 @@
       ]
     },
     "xmrw6": {
-      "version": "3.3.21",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.21.rpk",
-      "versionCode": 67,
+      "version": "3.3.23",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.23.rpk",
+      "versionCode": 69,
       "updatelogs": [
+        {
+          "version": "3.3.23",
+          "content": "优化界面显示内容，使其变得更简化，一眼就能看懂。\n优化快应用与模块数据同步模式"
+        },
         {
           "version": "3.3.18",
           "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
@@ -113,10 +121,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "3.3.21",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.21.rpk",
-      "versionCode": 67,
+      "version": "3.3.23",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.23.rpk",
+      "versionCode": 69,
       "updatelogs": [
+        {
+          "version": "3.3.23",
+          "content": "优化界面显示内容，使其变得更简化，一眼就能看懂。\n优化快应用与模块数据同步模式"
+        },
         {
           "version": "3.3.18",
           "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
@@ -144,10 +156,14 @@
       ]
     },
     "xmb10": {
-      "version": "3.3.21",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.21.rpk",
-      "versionCode": 67,
+      "version": "3.3.23",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.23.rpk",
+      "versionCode": 69,
       "updatelogs": [
+        {
+          "version": "3.3.23",
+          "content": "优化界面显示内容，使其变得更简化，一眼就能看懂。\n优化快应用与模块数据同步模式"
+        },
         {
           "version": "3.3.18",
           "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
@@ -175,10 +191,14 @@
       ]
     },
     "xmb10p": {
-      "version": "3.3.21",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.21.rpk",
-      "versionCode": 67,
+      "version": "3.3.23",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.23.rpk",
+      "versionCode": 69,
       "updatelogs": [
+        {
+          "version": "3.3.23",
+          "content": "优化界面显示内容，使其变得更简化，一眼就能看懂。\n优化快应用与模块数据同步模式"
+        },
         {
           "version": "3.3.18",
           "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
@@ -206,10 +226,14 @@
       ]
     },
     "xmb11": {
-      "version": "3.3.21",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.21.rpk",
-      "versionCode": 67,
+      "version": "3.3.23",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.23.rpk",
+      "versionCode": 69,
       "updatelogs": [
+        {
+          "version": "3.3.23",
+          "content": "优化界面显示内容，使其变得更简化，一眼就能看懂。\n优化快应用与模块数据同步模式"
+        },
         {
           "version": "3.3.18",
           "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
@@ -237,10 +261,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "3.3.21",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.21.rpk",
-      "versionCode": 67,
+      "version": "3.3.23",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.23.rpk",
+      "versionCode": 69,
       "updatelogs": [
+        {
+          "version": "3.3.23",
+          "content": "优化界面显示内容，使其变得更简化，一眼就能看懂。\n优化快应用与模块数据同步模式"
+        },
         {
           "version": "3.3.18",
           "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
@@ -268,10 +296,14 @@
       ]
     },
     "xmb9": {
-      "version": "3.3.21",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.21.rpk",
-      "versionCode": 67,
+      "version": "3.3.23",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.23.rpk",
+      "versionCode": 69,
       "updatelogs": [
+        {
+          "version": "3.3.23",
+          "content": "优化界面显示内容，使其变得更简化，一眼就能看懂。\n优化快应用与模块数据同步模式"
+        },
         {
           "version": "3.3.18",
           "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
@@ -299,10 +331,14 @@
       ]
     },
     "xmb9p": {
-      "version": "3.3.21",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.21.rpk",
-      "versionCode": 67,
+      "version": "3.3.23",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.23.rpk",
+      "versionCode": 69,
       "updatelogs": [
+        {
+          "version": "3.3.23",
+          "content": "优化界面显示内容，使其变得更简化，一眼就能看懂。\n优化快应用与模块数据同步模式"
+        },
         {
           "version": "3.3.18",
           "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
@@ -330,10 +366,14 @@
       ]
     },
     "xmws3": {
-      "version": "3.3.21",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.21.rpk",
-      "versionCode": 67,
+      "version": "3.3.23",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.23.rpk",
+      "versionCode": 69,
       "updatelogs": [
+        {
+          "version": "3.3.23",
+          "content": "优化界面显示内容，使其变得更简化，一眼就能看懂。\n优化快应用与模块数据同步模式"
+        },
         {
           "version": "3.3.18",
           "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
@@ -361,10 +401,14 @@
       ]
     },
     "xmws4": {
-      "version": "3.3.21",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.21.rpk",
-      "versionCode": 67,
+      "version": "3.3.23",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.23.rpk",
+      "versionCode": 69,
       "updatelogs": [
+        {
+          "version": "3.3.23",
+          "content": "优化界面显示内容，使其变得更简化，一眼就能看懂。\n优化快应用与模块数据同步模式"
+        },
         {
           "version": "3.3.18",
           "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
@@ -392,10 +436,14 @@
       ]
     },
     "xmws5": {
-      "version": "3.3.21",
-      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.21.rpk",
-      "versionCode": 67,
+      "version": "3.3.23",
+      "file_name": "downloads/com.naoh.bandclass.classschedule.release.3.3.23.rpk",
+      "versionCode": 69,
       "updatelogs": [
+        {
+          "version": "3.3.23",
+          "content": "优化界面显示内容，使其变得更简化，一眼就能看懂。\n优化快应用与模块数据同步模式"
+        },
         {
           "version": "3.3.18",
           "content": "为后续表盘服务做准备：为Lua表盘提供更新同步服务，并增强数据获取能力。如需测试版表盘进QQ群获取！"
